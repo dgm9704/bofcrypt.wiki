@@ -8,6 +8,12 @@ Initialization Vector is generated with encryption and attached before the encry
 
 The encryption key is encrypted with 2048-bit RSA using the public key of FIN-FSA. 
 
+FIN-FSA public key in Base64-coded format: 
+
+```
+<RSAKeyValue><Modulus> sAXZXDDI8PNwy6ZGDkis/McSbWFdi+B+UV/lyHJRtwwnLHkKvgbms2o6OG2lDqvdU92bmOBrVPn162murwqIyZk/j8rZcOI0wgIUV431prkj39pGBWK4pA2YUDSCvfImlXJXu8tMAwoATJAA5ntJ4lQxA9ODeDhwlKI/yPxl+xUTrloLjsRn5KOrVCiweZO1eZq6ViVKmHCgH8XUSZYtbzmes9UBZgHGLj+L+pLJhF0aFzfc3+Ay1E/iEpus9y4e6rdf8C94wLxBIrE9hOSvm2V/WVZ5Ngg2OsUZO9K9aLl8lLMkVTw+QNDlru3z5xII/IWjjdoxZUEKQPMpYt41qw==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue>
+```
+
 I.e. the encrypted document has RSA-2048-encrypted AES session key and encrypted data ”[IV][Data]”. 
 
 The encrypted session key and the encrypted data are base64-encoded in the ENCRYPTED_REPORT -xml document.
